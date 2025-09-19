@@ -1,2 +1,2 @@
 # first-bookmark-wedsite-
-only using html
+only using ht
